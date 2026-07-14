@@ -1,0 +1,75 @@
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact - Sanskriti</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <nav>
+    <a href="home.html" class="logo">sanskriti<span>.</span>dev</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="home.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><button id="themeToggle" class="nav-theme-toggle" type="button" aria-label="Toggle theme">Theme</button></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">CONTACT</div>
+      <h2>Let's talk.</h2>
+    </div>
+    <div class="contact-grid">
+      <form id="contactForm" class="reveal" novalidate>
+        <div class="field" id="nameField">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name">
+          <div class="err">Please enter your name.</div>
+        </div>
+        <div class="field" id="emailField">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com">
+          <div class="err">Please enter a valid email address.</div>
+        </div>
+        <div class="field" id="messageField">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="What would you like to say?"></textarea>
+          <div class="err">Message should be at least 10 characters.</div>
+        </div>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+        <div class="form-status" id="formStatus">Message sent — thank you! (This is a front-end demo; connect a backend or form service to actually receive messages.)</div>
+      </form>
+
+      <div class="contact-side reveal">
+        <div class="k">Elsewhere</div>
+        <div class="social-list">
+          <a href="mailto:you@example.com">Email <span class="arrow">→</span></a>
+          <a href="https://github.com/" target="_blank" rel="noopener">GitHub <span class="arrow">→</span></a>
+          <a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn <span class="arrow">→</span></a>
+          <a href="resume.pdf" download>Résumé (PDF) <span class="arrow">→</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © <span id="year"></span> Sanskriti. Built with HTML, CSS &amp; JavaScript.
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

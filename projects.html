@@ -1,0 +1,82 @@
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects - Sanskriti</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <nav>
+    <a href="home.html" class="logo">sanskriti<span>.</span>dev</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="home.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><button id="themeToggle" class="nav-theme-toggle" type="button" aria-label="Toggle theme">Theme</button></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">PROJECTS</div>
+      <h2>Selected work.</h2>
+    </div>
+    <div class="projects-list reveal">
+      <div class="project">
+        <div class="idx">01</div>
+        <div>
+          <h3>Image Classification with CNNs</h3>
+          <p>A convolutional neural network trained to classify images across multiple categories, built to compare pooling and regularization strategies.</p>
+          <div class="tags"><span>Python</span><span>TensorFlow</span><span>CNN</span></div>
+        </div>
+        <a href="#" class="link">View on GitHub →</a>
+      </div>
+      <div class="project">
+        <div class="idx">02</div>
+        <div>
+          <h3>NLP Sentiment Analyzer</h3>
+          <p>Text classification pipeline for sentiment detection, covering tokenization, embeddings, and model comparison.</p>
+          <div class="tags"><span>Python</span><span>NLP</span><span>scikit-learn</span></div>
+        </div>
+        <a href="#" class="link">View on GitHub →</a>
+      </div>
+      <div class="project">
+        <div class="idx">03</div>
+        <div>
+          <h3>Portfolio Website</h3>
+          <p>This site — hand-built with HTML, CSS and vanilla JavaScript, with a focus on responsive layout and small interaction details.</p>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+        </div>
+        <a href="#" class="link">View on GitHub →</a>
+      </div>
+      <div class="project">
+        <div class="idx">04</div>
+        <div>
+          <h3>Human Activity Recognition using Wi-Fi Sensing</h3>
+          <p>Summer internship project at NIT Jalandhar focused on detecting human activities through Wi-Fi sensing signals and pattern analysis.</p>
+          <div class="tags"><span>Wi-Fi Sensing</span><span>Signal Processing</span><span>Research</span></div>
+        </div>
+        <a href="#" class="link">View details →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © <span id="year"></span> Sanskriti. Built with HTML, CSS &amp; JavaScript.
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

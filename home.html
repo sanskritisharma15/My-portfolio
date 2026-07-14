@@ -1,0 +1,58 @@
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sanskriti — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <nav>
+    <a href="home.html" class="logo">sanskriti<span>.</span>dev</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="home.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><button id="themeToggle" class="nav-theme-toggle" type="button" aria-label="Toggle theme">Theme</button></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- HOME -->
+<section id="home" class="hero">
+  <div class="hero-grid">
+    <div>
+      <div class="hero-top">
+        <div class="eyebrow">B.TECH CSE · ARTIFICIAL INTELLIGENCE &amp; MACHINE LEARNING</div>
+      </div>
+      <h1>Building things that <span class="accent">learn</span>, and telling stories that <span class="accent">stick</span>.</h1>
+      <p class="lead">I'm Sanskriti — a Computer Science student focused on artificial intelligence and machine learning, building thoughtful solutions that combine technical depth with clear communication.</p>
+      <div class="btn-row">
+        <a href="projects.html" class="btn btn-primary">View Projects</a>
+        <a href="resume.pdf" class="btn btn-ghost" download>Download Résumé</a>
+      </div>
+    </div>
+    <div class="terminal" aria-hidden="true">
+      <div class="terminal-bar">
+        <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+        <span class="terminal-title">sanskriti@portfolio ~ </span>
+      </div>
+      <div class="terminal-body" id="termBody"></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © <span id="year"></span> Sanskriti. Built with HTML, CSS &amp; JavaScript.
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
