@@ -2,7 +2,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sanskriti — Portfolio</title>
+<title>Sanskriti Sharma — AI/ML Engineering</title>
+<meta name="description" content="Sanskriti Sharma — B.Tech CSE (AI & ML) student at JNGEC Sundernagar, building applied machine learning projects.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
@@ -11,7 +12,7 @@
 
 <header>
   <nav>
-    <a href="home.html" class="logo">sanskriti<span>.</span>dev</a>
+    <a href="home.html" class="logo">Sanskriti<span> </span>Sharma</a>
     <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">☰</button>
     <ul class="nav-links" id="navLinks">
       <li><a href="home.html">Home</a></li>
@@ -24,18 +25,25 @@
   </nav>
 </header>
 
-<!-- HOME -->
+<!-- HOME / HERO -->
 <section id="home" class="hero">
+  <div class="sky-ornaments">
+    <div class="sun-moon" role="button" tabindex="0" aria-label="Toggle day/night theme"></div>
+    <div class="cloud cloud-one"></div>
+    <div class="cloud cloud-two"></div>
+    <div class="cloud cloud-three"></div>
+    <div class="cloud cloud-four"></div>
+  </div>
   <div class="hero-grid">
     <div>
       <div class="hero-top">
         <div class="eyebrow">B.TECH CSE · ARTIFICIAL INTELLIGENCE &amp; MACHINE LEARNING</div>
       </div>
-      <h1>Building things that <span class="accent">learn</span>, and telling stories that <span class="accent">stick</span>.</h1>
-      <p class="lead">I'm Sanskriti — a Computer Science student focused on artificial intelligence and machine learning, building thoughtful solutions that combine technical depth with clear communication.</p>
+      <h1>Building things that <span class="accent">learn</span>, and telling stories that stick.</h1>
+      <p class="lead">I'm Sanskriti — a Computer Science student at JNGEC, Sundernagar, specializing in AI &amp; ML. I build applied machine learning projects, from signal-based activity recognition to hands-on tools, backed by a research internship at NIT Jalandhar.</p>
       <div class="btn-row">
         <a href="projects.html" class="btn btn-primary">View Projects</a>
-        <a href="resume.pdf" class="btn btn-ghost" download>Download Résumé</a>
+        <a href="Resume.pdf" class="btn btn-ghost" download>Download Résumé</a>
       </div>
     </div>
     <div class="terminal" aria-hidden="true">
@@ -48,11 +56,43 @@
   </div>
 </section>
 
+<!-- QUICK HIGHLIGHTS -->
+<section id="highlights">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">AT A GLANCE</div>
+      <h2>A quick snapshot.</h2>
+    </div>
+    <div class="skills-grid reveal">
+      <div class="skill-cell">
+        <div class="num">01</div>
+        <h3>AI/ML Specialization</h3>
+        <p>B.Tech CSE with a focus on AI &amp; ML — JNGEC, Sundernagar, SGPA 7.64</p>
+      </div>
+      <div class="skill-cell">
+        <div class="num">02</div>
+        <h3>NIT Jalandhar Internship</h3>
+        <p>Summer intern researching Human Activity Recognition using Wi-Fi sensing</p>
+      </div>
+      <div class="skill-cell">
+        <div class="num">03</div>
+        <h3>Python-first ML toolkit</h3>
+        <p>scikit-learn, Pandas, NumPy, Matplotlib — with C++ for core fundamentals</p>
+      </div>
+      <div class="skill-cell">
+        <div class="num">04</div>
+        <h3>IIT Mandi Workshops</h3>
+        <p>AI/ML and Data Science &amp; Business Analytics workshops at Xpecto, IIT Mandi</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <footer>
   © <span id="year"></span> Sanskriti. Built with HTML, CSS &amp; JavaScript.
 </footer>
 
 <script src="script.js"></script>
- 
+
 </body>
 </html>
