@@ -45,10 +45,15 @@
     }
   });
 
+  // ---- Sun/moon ornament also toggles theme, if present on the page ----
+  const sunMoon = document.querySelector('.sun-moon');
+  sunMoon?.addEventListener('click', toggleTheme);
+
   applyTheme(initialIsDay);
 
   // ---- Footer year ----
-  document.getElementById('year').textContent = new Date().getFullYear();
+  const yearEl = document.getElementById('year');
+  if (yearEl) yearEl.textContent = new Date().getFullYear();
 
   // ---- Scroll reveal ----
   const revealEls = document.querySelectorAll('.reveal');
@@ -68,7 +73,9 @@
     { type: 'cmd', text: 'whoami' },
     { type: 'out', text: 'sanskriti — B.Tech CSE, AI/ML' },
     { type: 'cmd', text: 'cat skills.txt' },
-    { type: 'out', text: 'Python · TensorFlow · scikit-learn · JavaScript' },
+    { type: 'out', text: 'Python · scikit-learn · Pandas · NumPy · Matplotlib' },
+    { type: 'cmd', text: 'cat internship.txt' },
+    { type: 'out', text: 'NIT Jalandhar — Human Activity Recognition using Wi-Fi Sensing' },
     { type: 'cmd', text: './run_portfolio.sh' },
     { type: 'out', text: 'Loading projects... done.' },
   ];
